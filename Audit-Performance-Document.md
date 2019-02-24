@@ -1,12 +1,11 @@
-Audit performance document
-
 Welcome to my report in which I analyse and compare the performance of my own todo list app against the competitor’s app. I was able to achieve this by using the Chrome Developer Tools in the browser. The extension is called ‘Lighthouse’. Lighthouse is an open-source, automated tool for improving the performance, quality, and correctness of web apps. 
 
 When auditing a page, Lighthouse runs a barrage of tests against the page, and then generates a report on how well the page did. From here you can use the failing tests as indicators on what you can do to improve your app.
 
 Here are the summaries of how the tests went.
 
-Competitors app - todolistme.net performance audit report
+**Competitors app - todolistme.net performance audit report**
 
-My app - todo-list-app performance audit report
 
+
+**My app - todo-list-app performance audit report**
