@@ -5,9 +5,8 @@ When auditing a page, Lighthouse runs a barrage of tests against the page, and t
 Here are the summaries of how the tests went.
 
 **Competitors app - todolistme.net performance audit report**
-
-[[https://github.com/robgillibrand/Todo-List-App/tree/master/Images/todolistme-summary.png]
+![Todo List App Summary](https://github.com/robgillibrand/Todo-List-App/blob/master/Images/todolistme-summary.png)
 
 **My app - todo-list-app performance audit report**
 
-[[https://github.com/robgillibrand/Todo-List-App/tree/master/Images/todo-list-app-summary.png]
+![Todo List App Summary](https://github.com/robgillibrand/Todo-List-App/blob/master/Images/todo-list-app-summary.png)
