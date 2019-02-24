@@ -6,6 +6,7 @@ Here are the summaries of how the tests went.
 
 **Competitors app - todolistme.net performance audit report**
 
+[[https://github.com/robgillibrand/ToDo-List-App/blob/master/images/octocat.png|alt=octocat]
 ![](Images/todolistme-summary.png)
 
 **My app - todo-list-app performance audit report**
