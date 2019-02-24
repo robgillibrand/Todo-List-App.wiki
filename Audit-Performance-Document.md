@@ -6,6 +6,8 @@ Here are the summaries of how the tests went.
 
 **Competitors app - todolistme.net performance audit report**
 
-
+![](Todo-List-App/Images/todolistme-summary.png)
 
 **My app - todo-list-app performance audit report**
+
+![](Todo-List-App/Images/todo-list-app-summary.png)
