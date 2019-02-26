@@ -6,4 +6,7 @@ The Todos List is a single page app, so when it's launched you are met with this
 
 ![App Screen Shot](https://github.com/robgillibrand/Todo-List-App/blob/master/Images/Screen%20Shot%20Todos%20App.png)
 
+To add an entry, simply type in the todo and press return:
+
+![Screen shot of added entry](https://github.com/robgillibrand/Todo-List-App/blob/master/Images/Screen%20Shot%20Added%20Todo.png)
 
