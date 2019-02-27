@@ -21,3 +21,9 @@ To mark an entry as completed, click on the circle next to the entry and a tick 
 When you've completed all your entries, click on the "Clear Completed" button and this will reset your list:
 
 ![Screenshot clear all completed todos](https://github.com/robgillibrand/Todo-List-App/blob/master/Images/Screen%20Shot%20Clear%20Completed%20Todos.png)
+
+**Installation**
+
+To install the Todos app, download the todo-list-project.zip, unzip the file and click on the index.html to get started.
+
+![Screenshot Todo app installation](https://github.com/robgillibrand/Todo-List-App/blob/master/Images/Screen%20Shot%20Installation.png)
