@@ -29,3 +29,8 @@ Or a function to set how the view should look. For example if the user only want
 		`});`
 	`}; `
 
+**helpers.js**
+
+The helpers file handles the events from the app user and to know what is going on in the screen.
+
+**model.js**
