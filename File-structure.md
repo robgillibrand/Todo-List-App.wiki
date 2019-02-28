@@ -1,6 +1,10 @@
 In this section I'll try to explain about how the app is structured and what the different files do.
 
-**app.js**
+## index.html
+
+Index.html is the homepage of the app and brings together all the building blocks of the app - eg. css for styling the page.
+
+## app.js
 
 This is the main file that creates our todo list. It sets up a object called 'Todo' with a constructor function,   and all the files for the app then make up the properties of the object. It is considered good practice to name constructor functions with an upper-case first letter.
 
@@ -16,7 +20,7 @@ The todo list is given a name: `var todo = new Todo('todos-vanillajs');` and the
 		`todo.controller.setView(document.location.hash);`
 	`}`
 
-**controller.js**
+## controller.js
 
 The controller file has all the functions needed to make the app work eg. a function to add a todo to the list: `self.view.bind('newTodo', function (title) {`
 			`self.addItem(title);`
@@ -29,69 +33,69 @@ Or a function to set how the view should look. For example if the user only want
 		`});`
 	`}; `
 
-**helpers.js**
+## helpers.js
 
 The helpers file handles the events from the app user and is used to know what is going on in the screen.
 
-**model.js**
+## model.js
 
 This file has functions to handle the input from the user to retrieve, edit and delete data from storage. This function for example, will remove all data from the local storage: `Model.prototype.removeAll = function (callback) {`
 		`this.storage.drop(callback);`
 	`};`
 
-**store.js**
+## store.js
 
 This file contains functions that handle the data in the store. This function will remove an item or todo from the store based on the id number: `Store.prototype.remove = function (id, callback) {`
 		`var data = JSON.parse(localStorage[this._dbName]);`
 		`var todos = data.todos;`
 		`var todoId;`
 		
-		`for (var i = 0; i < todos.length; i++) {`
-			`if (todos[i].id == id) {`
-				`todoId = todos[i].id;`
-			`}`
-		`}`
+		for (var i = 0; i < todos.length; i++) {
+			if (todos[i].id == id) {
+				todoId = todos[i].id;
+			}
+		}
 
-		`for (var i = 0; i < todos.length; i++) {`
-			`if (todos[i].id == todoId) {`
-				`todos.splice(i, 1);`
-			`}`
-		`}`
+		for (var i = 0; i < todos.length; i++) {
+			if (todos[i].id == todoId) {
+				todos.splice(i, 1);
+			}
+		}
 
-		`localStorage[this._dbName] = JSON.stringify(data);`
-		`callback.call(this, todos);`
-	`};`
+		localStorage[this._dbName] = JSON.stringify(data);
+		callback.call(this, todos);
+	};
 
-**template.js**
+## template.js
 
 In the template file, templates are set up for updating the index.html file. This function loops through the data to see how many of the tasks in the todo list have been checked or completed so the display can be instantly updated: `Template.prototype.show = function (data) {`
 		`var i, l;`
 		`var view = '';`
 
-		`for (i = 0, l = data.length; i < l; i++) {`
-			`var template = this.defaultTemplate;`
-			`var completed = '';`
-			`var checked = '';`
+		for (i = 0, l = data.length; i < l; i++) {
+			var template = this.defaultTemplate;
+			var completed = '';
+			var checked = '';
 
-			`if (data[i].completed) {`
-				`completed = 'completed';`
-				`checked = 'checked';`
-			`}`
+			if (data[i].completed) {
+				completed = 'completed';
+				checked = 'checked';
+			}
 
-			`template = template.replace('{{id}}', data[i].id);`
-			`template = template.replace('{{title}}', escape(data[i].title));`
-			`template = template.replace('{{completed}}', completed);`
-			`template = template.replace('{{checked}}', checked);`
+			template = template.replace('{{id}}', data[i].id);
+			template = template.replace('{{title}}', escape(data[i].title));
+			template = template.replace('{{completed}}', completed);
+			template = template.replace('{{checked}}', checked);
 
-			`view = view + template;`
-		`}`
+			view = view + template;
+		}
 
-		`return view;`
-	`};  `
+		return view;
+	};  
 
-**view.js**
+## view.js
 
-The file view.js reacts to events on the screen and re-renders accordingly. This function updates the todos count after a todo has been added or deleted: **updateElementCount: function () {**
-				**self.$todoItemCounter.innerHTML = self.template.itemCounter(parameter);**
-			**},**
+The file view.js reacts to events on the screen and re-renders accordingly. This function updates the todos count after a todo has been added or deleted: `updateElementCount: function () {`
+				`self.$todoItemCounter.innerHTML = self.template.itemCounter(parameter);`
+			`},`
  
