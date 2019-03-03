@@ -4,7 +4,7 @@ I achieved my audit by using the **Chrome Developer Tools** in the browser. The 
 
 When auditing a page, Lighthouse runs a barrage of tests against the page, and then generates a report on how well the page did. From here you can use the failing tests as indicators on what you can do to improve your app.
 
-Here are the summaries of how the tests went.
+Here are the summaries of how the tests went:
 
 **Competitors app - todolistme.net performance audit report**
 ![Todo List App Summary](https://github.com/robgillibrand/Todo-List-App/blob/master/Images/todolistme-summary.png)
@@ -12,5 +12,21 @@ Here are the summaries of how the tests went.
 **My app - todo-list-app performance audit report**
 
 ![Todo List App Summary](https://github.com/robgillibrand/Todo-List-App/blob/master/Images/todo-list-app-summary.png)
+
+**Observations**
+
+* My app has considerable better performance at 100% compared to the competitors at 73%.
+* Both apps are poor at accessibility 
+* My app performs well with best practices, but there is room for improvement with the competitor.
+* The competitor's app performs better with it's SEO(Search Engine Optimisation) but both sites could do better.
+* My app performs as a PWA(Progressive Web App) and the competitor doesn't. According to [Medium.com ](https://medium.com/@amberleyjohanna/seriously-though-what-is-a-progressive-web-app-56130600a093) a PWA is:
+1. Responsive
+2. Connectivity independent
+3. App-like-interactions
+4. Fresh
+5. Safe 
+6. Discoverable
+7. Re-engagable
+8. Installable
 
  
